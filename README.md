@@ -1,25 +1,25 @@
 # AI Agent Toolkit
 
-A practical collection of reusable tools, utilities, and patterns for building reliable AI agents and LLM applications.
+Practical tools, utilities, and patterns for building reliable AI agents and LLM applications.
 
-## Why this exists
-Most agent demos look great until you try to use them in real projects. This toolkit focuses on the boring but critical parts:
+---
+
+## Goal
+
+Most agent demos look good until you try to use them in real projects.  
+This toolkit focuses on the practical parts:
 
 - Clean tool interfaces
-- Error handling & retries
+- Error handling patterns
 - Structured outputs
-- Memory and context management helpers
-- Prompt + tool composition patterns
+- Simple memory helpers
+- Prompt + tool composition
 
-## Features
-- Ready-to-use tool templates
-- Utilities for structured LLM responses
-- Lightweight memory helpers
-- Patterns for multi-step agent workflows
-- Designed to work with modern LLM frameworks
+---
 
 ## Structure
-```
+
+```text
 ai-agent-toolkit/
 ├── tools/          # Reusable agent tools
 ├── utils/          # Helper functions
@@ -28,11 +28,19 @@ ai-agent-toolkit/
 └── prompts/        # System & tool prompts
 ```
 
-## Quick Start
-Coming soon — core modules are being added.
+---
 
-## Contributing
-Ideas, improvements, and well-scoped PRs are welcome.
+## Status
+
+This repository is under active improvement.  
+Core patterns and examples are being added.
+
+Related projects:
+- [awesome-mcp-skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)
+- [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)
+
+---
 
 ## License
+
 MIT
