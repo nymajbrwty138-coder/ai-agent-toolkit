@@ -2,6 +2,8 @@
 
 Practical tools, utilities, and patterns for building reliable AI agents and LLM applications.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 ---
 
 ## Goal
@@ -21,23 +23,40 @@ This toolkit focuses on the practical parts:
 
 ```text
 ai-agent-toolkit/
-├── tools/          # Reusable agent tools
+├── tools/          # Reusable agent tools (coming)
 ├── utils/          # Helper functions
 ├── patterns/       # Common agent patterns
+│   ├── retry-with-backoff.md
+│   ├── structured-output.md
+│   └── tool-error-handling.md
 ├── examples/       # Minimal working examples
+│   └── minimal-agent-loop.md
 └── prompts/        # System & tool prompts
+    └── system-reliable-agent.md
 ```
+
+---
+
+## Key Patterns Included
+
+- **Retry with exponential backoff** — handle flaky APIs
+- **Structured output** — force clean JSON from the model
+- **Tool error handling** — make failures understandable to the agent
+- **Minimal agent loop** — conceptual reference implementation
+
+---
+
+## Related Projects
+
+- [awesome-mcp-skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)
+- [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)
+- [neural-prompt-lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)
 
 ---
 
 ## Status
 
-This repository is under active improvement.  
-Core patterns and examples are being added.
-
-Related projects:
-- [awesome-mcp-skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)
-- [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)
+Actively improved. Core patterns and examples are now available.
 
 ---
 
